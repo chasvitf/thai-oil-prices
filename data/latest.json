@@ -1,83 +1,10 @@
 {
- "updated": "2026-12-07T10:44",
- "date": "2026-12-07",
+ "updated": "2026-12-08T08:07",
+ "date": "2026-12-08",
  "brands": {
   "ptt": {
    "name": "ปตท. (PTT)",
-   "products": [
-    {
-     "product": "diesel_b20",
-     "label": "ดีเซล B20",
-     "name": "ดีเซล B20",
-     "price": 32.9,
-     "since": "2026-12-03T05:00",
-     "tomorrow": null
-    },
-    {
-     "product": "diesel",
-     "label": "ดีเซล",
-     "name": "ดีเซล",
-     "price": 39.34,
-     "since": "2026-12-03T05:00",
-     "tomorrow": null
-    },
-    {
-     "product": "gasohol_e20",
-     "label": "แก๊สโซฮอล์ E20",
-     "name": "เบนซินแก๊สโซฮอล์ E20",
-     "price": 29.6,
-     "since": "2026-12-03T05:00",
-     "tomorrow": null
-    },
-    {
-     "product": "gasohol_91",
-     "label": "แก๊สโซฮอล์ 91",
-     "name": "เบนซินแก๊สโซฮอล์ 91",
-     "price": 37.82,
-     "since": "2026-12-03T05:00",
-     "tomorrow": null
-    },
-    {
-     "product": "gasohol_95",
-     "label": "แก๊สโซฮอล์ 95",
-     "name": "เบนซินแก๊สโซฮอล์ 95",
-     "price": 38.19,
-     "since": "2026-12-03T05:00",
-     "tomorrow": null
-    },
-    {
-     "product": "benzine_95",
-     "label": "เบนซิน 95",
-     "name": "เบนซิน",
-     "price": 47.68,
-     "since": "2026-12-03T05:00",
-     "tomorrow": null
-    },
-    {
-     "product": "premium_gasohol_95",
-     "label": "แก๊สโซฮอล์ 95 พรีเมียม",
-     "name": "Super Power GSH95",
-     "price": 47.05,
-     "since": "2026-12-03T05:00",
-     "tomorrow": null
-    },
-    {
-     "product": "premium_diesel",
-     "label": "ดีเซลพรีเมียม",
-     "name": "Super Power Diesel",
-     "price": 49.05,
-     "since": "2026-12-03T05:00",
-     "tomorrow": null
-    },
-    {
-     "product": "premium_98",
-     "label": "เบนซินพรีเมียม 98+",
-     "name": "Super Power X99",
-     "price": 49.05,
-     "since": "2026-12-03T05:00",
-     "tomorrow": null
-    }
-   ]
+   "products": []
   },
   "bangchak": {
    "name": "บางจาก",
